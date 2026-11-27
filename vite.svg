@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <rect width="500" height="500" fill="#1A1B26" rx="60" />
+
+  <circle cx="40" cy="40" r="6" fill="#F7768E" />
+  <circle cx="65" cy="40" r="6" fill="#E0AF68" />
+  <circle cx="90" cy="40" r="6" fill="#9ECE6A" />
+
+  <text x="250" y="275" font-family="'Fira Code', 'Courier New', Courier, monospace" font-size="120" font-weight="bold" text-anchor="middle" fill="#000000" opacity="0.4">
+    &lt;/TM&gt;
+  </text>
+  
+  <text x="250" y="265" font-family="'Fira Code', 'Courier New', Courier, monospace" font-size="120" font-weight="bold" text-anchor="middle">
+    <tspan fill="#7AA2F7">&lt;/</tspan>
+    <tspan fill="#FFFFFF">TM</tspan>
+    <tspan fill="#7AA2F7">&gt;</tspan>
+  </text>
+
+  <text x="250" y="350" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" fill="#A9B1D6" text-anchor="middle" letter-spacing="6">
+    FULL STACK
+  </text>
+
+  <rect x="210" y="390" width="80" height="4" fill="#BB9AF7" rx="2" />
+</svg>
