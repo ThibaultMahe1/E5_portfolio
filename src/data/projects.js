@@ -11,7 +11,7 @@ const projects = [
     category: 'web',
     color: 'from-blue-500 to-cyan-500',
     // ── Détails pour la page projet (E5) ──
-    contexte: `Ce projet a été réalisé dans le cadre du BTS SIO SLAM. Le centre équestre de Pontchâteau souhaitait disposer d'un site web vitrine moderne pour présenter ses activités, ses tarifs et ses événements à de potentiels cavaliers et familles. Il s'agissait d'un projet de développement web full-stack, avec une forte orientation sur l'expérience utilisateur et la présentation visuelle.`,
+    contexte: `Ce projet a été réalisé dans le cadre de mon BTS SIO SLAM, diplôme que j'ai obtenu en 2024. Le centre équestre de Pontchâteau souhaitait disposer d'un site web vitrine moderne pour présenter ses activités, ses tarifs et ses événements à de potentiels cavaliers et familles. Il s'agissait d'un projet de développement web full-stack, avec une forte orientation sur l'expérience utilisateur et la présentation visuelle.`,
     objectifs: [
       'Concevoir une application web responsive et moderne',
       'Présenter les activités et tarifs du centre équestre',
@@ -63,7 +63,7 @@ const projects = [
     github: 'https://github.com/ThibaultMahe1/E6_app_lourde',
     category: 'desktop',
     color: 'from-purple-500 to-indigo-500',
-    contexte: `Ce projet a été réalisé dans le cadre du BTS SIO SLAM, en complément du site web vitrine du centre équestre de Pontchâteau. Le centre avait besoin d'un outil de gestion interne permettant d'administrer le contenu du site web sans passer directement par la base de données. L'application lourde offre une interface de bureau complète pour gérer les utilisateurs, les événements, les tarifs, les galeries d'images et les chevaux du club.`,
+    contexte: `Ce projet a été réalisé dans le cadre de mon BTS SIO SLAM, diplôme que j'ai obtenu en 2024. Le centre équestre de Pontchâteau avait besoin d'un outil de gestion interne permettant d'administrer le contenu du site web sans passer directement par la base de données. L'application lourde offre une interface de bureau complète pour gérer les utilisateurs, les événements, les tarifs, les galeries d'images et les chevaux du club.`,
     objectifs: [
       'Développer une application de bureau pour la gestion du site web du centre équestre',
       'Permettre la gestion des utilisateurs (création, modification, suppression)',
@@ -111,7 +111,7 @@ const projects = [
     category: 'web',    
     color: 'from-blue-500 to-cyan-500',
     // ── Détails pour la page projet (E5) ──
-    contexte: `Ce projet a été réalisé dans le cadre du BTS SIO SLAM. L'objectif était de créer une application web éducative destinée aux enfants pour les aider à apprendre les bases des mathématiques de manière ludique. Le projet a été développé en utilisant PHP pour le back-end, avec une base de données MariaDB pour stocker les questions et les scores des utilisateurs. Le front-end a été conçu avec HTML, CSS et JavaScript pour offrir une expérience interactive et engageante.`,
+    contexte: `Ce projet a été réalisé dans le cadre de mon BTS SIO SLAM, diplôme que j'ai obtenu en 2024. L'objectif était de créer une application web éducative destinée aux enfants pour les aider à apprendre les bases des mathématiques de manière ludique. Le projet a été développé en utilisant PHP pour le back-end, avec une base de données MariaDB pour stocker les questions et les scores des utilisateurs. Le front-end a été conçu avec HTML, CSS et JavaScript pour offrir une expérience interactive et engageante.`,
     objectifs: [
         'Concevoir une application web éducative pour les enfants',
         'Créer une interface utilisateur attrayante et facile à utiliser',
@@ -167,7 +167,7 @@ const projects = [
     github: 'https://github.com/ThibaultMahe1/projet-securit-',
     category: 'web',
     color: 'from-orange-500 to-red-500',
-    contexte: `Ce projet a été réalisé dans le cadre du BTS SIO SLAM en 2ème année. L'objectif était de concevoir un système de paiement sécurisé en PHP natif (sans framework). GoatPay permet aux utilisateurs de s'inscrire, se connecter et effectuer des paiements par carte bancaire. Les données sensibles (numéro de carte, date d'expiration) sont chiffrées en base de données via AES-256. Un espace administrateur permet de consulter tous les paiements et d'effectuer des remboursements.`,
+    contexte: `Ce projet a été réalisé dans le cadre de mon BTS SIO SLAM en 2ème année, diplôme que j'ai obtenu en 2024. L'objectif était de concevoir un système de paiement sécurisé en PHP natif (sans framework). GoatPay permet aux utilisateurs de s'inscrire, se connecter et effectuer des paiements par carte bancaire. Les données sensibles (numéro de carte, date d'expiration) sont chiffrées en base de données via AES-256. Un espace administrateur permet de consulter tous les paiements et d'effectuer des remboursements.`,
     objectifs: [
       'Concevoir un système de paiement sécurisé de bout en bout',
       'Implémenter le chiffrement AES-256 des données bancaires',

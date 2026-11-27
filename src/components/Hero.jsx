@@ -5,7 +5,7 @@ import { MagneticButton } from './AnimatedElements';
 
 const roles = [
   'Développeur Web',
-  'Étudiant BTS SIO',
+  'Étudiant en BUT Informatique',
   'Passionné de Code',
   'Futur Développeur Fullstack',
 ];
@@ -76,7 +76,7 @@ export default function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400" />
             </span>
-            <span className="text-emerald-300">Disponible pour un stage / alternance</span>
+            <span className="text-emerald-300">Disponible pour un stage/alternance</span>
           </span>
         </motion.div>
 
@@ -102,8 +102,8 @@ export default function Hero() {
           variants={fadeUpItem}
           className="text-sm sm:text-base md:text-lg text-gray-500 mb-8 sm:mb-10 max-w-xl mx-auto leading-relaxed"
         >
-          Passionné par le développement web et logiciel, Thibault Mahé crée des solutions
-          numériques modernes et performantes.
+          Développeur web passionné, en 3ème année de BUT Informatique à l'IUT de Nantes. 
+          Diplômé BTS SIO SLAM, je crée des solutions numériques modernes et performantes.
         </motion.p>
 
         {/* CTA Buttons */}

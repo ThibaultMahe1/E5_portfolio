@@ -4,8 +4,8 @@ import { MapPin, Calendar, GraduationCap, Heart, User } from 'lucide-react';
 
 const infos = [
   { icon: MapPin, label: 'Localisation', value: 'Saint-Nazaire, France', color: 'from-blue-400 to-cyan-400' },
-  { icon: Calendar, label: 'Âge', value: '20 ans', color: 'from-violet-400 to-purple-400' },
-  { icon: GraduationCap, label: 'Formation', value: 'BTS SIO SLAM', color: 'from-amber-400 to-orange-400' },
+  { icon: Calendar, label: 'Âge', value: '21 ans', color: 'from-violet-400 to-purple-400' },
+  { icon: GraduationCap, label: 'Formation', value: '3ème année BUT Informatique', color: 'from-amber-400 to-orange-400' },
   { icon: Heart, label: 'Passions', value: 'Dev, Tech, Gaming', color: 'from-pink-400 to-rose-400' },
 ];
 
@@ -74,13 +74,15 @@ export default function About() {
               Bonjour, je suis <span className="gradient-text-animated">Thibault Mahé</span> !
             </h3>
             <p className="text-gray-400 mb-4 sm:mb-5 leading-relaxed text-sm sm:text-base">
-              Actuellement en BTS SIO option SLAM, je suis passionné par le développement 
-              d'applications et la création de solutions numériques innovantes. J'aime 
-              relever des défis techniques et apprendre de nouvelles technologies.
+              Actuellement en 3ème année de BUT Informatique à l'IUT de Nantes, je poursuis 
+              mes études après avoir obtenu mon diplôme BTS SIO option SLAM en 2024. Je suis passionné 
+              par le développement d'applications et la création de solutions numériques innovantes. 
+              J'aime relever des défis techniques et apprendre de nouvelles technologies.
             </p>
             <p className="text-gray-400 mb-7 sm:mb-8 leading-relaxed text-sm sm:text-base">
               Mon objectif est de devenir un développeur fullstack capable de concevoir 
-              des applications web et mobiles performantes, tout en restant à l'écoute 
+              des applications web et mobiles performantes. J'approfondis mes connaissances 
+              et mes compétences à travers des projets concrets et en restant à l'écoute 
               des dernières tendances du secteur.
             </p>
 
